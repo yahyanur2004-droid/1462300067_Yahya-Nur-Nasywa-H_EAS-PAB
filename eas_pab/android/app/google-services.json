@@ -1,0 +1,47 @@
+{
+    "project_info": {
+        "project_number": "625436442151",
+        "project_id": "remidi-13906",
+        "storage_bucket": "remidi-13906.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:625436442151:android:20cba07720ee520ef4d802",
+                "android_client_info": {
+                    "package_name": "com.remidi.pab"
+                }
+            },
+            "oauth_client": [
+                {
+                    "client_id": "625436442151-65gh6o5dkcljap586d234ggi0oj2v1te.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.remidi.pab",
+                        "certificate_hash": "365f48011ef363ec447dc5cc4f1ce024d7bd66dd"
+                    }
+                },
+                {
+                    "client_id": "625436442151-mljlicb5qsv2fnd4s986lrvurjijnagh.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyB80kZMavrdhEebN9uA5j_wI_RDFlGyUvk"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "625436442151-mljlicb5qsv2fnd4s986lrvurjijnagh.apps.googleusercontent.com",
+                            "client_type": 3
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
